@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  background: #f4f6fb; color: #222;
+  margin: 0; padding: 2rem 1rem;
+  display: flex; justify-content: center;
+}
+main {
+  background: #fff; width: 100%; max-width: 560px;
+  padding: 1.5rem 2rem; border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
+}
+h1 { font-size: 1.5rem; margin-top: .5rem; }
+input, select, textarea, button {
+  font: inherit; padding: .5rem .75rem;
+  border-radius: 8px; border: 1px solid #ccc;
+}
+button { background: #4a6cf7; color: #fff; border: none; cursor: pointer; }
+button:hover { background: #3653d6; }
+.fila { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.fila input, .fila textarea { flex: 1; min-width: 160px; }
+.error { color: #c0392b; }
+.exito { color: #1e8449; }
+.volver { font-size: .9rem; color: #4a6cf7; text-decoration: none; }
+
+.contenedor { display: grid; gap: 1.5rem; grid-template-columns: 1fr 1fr; }
+@media (max-width: 520px) { .contenedor { grid-template-columns: 1fr; } }
+label { display: flex; flex-direction: column; gap: .3rem; margin-bottom: .8rem; }
+#avisoFoto { font-size: .85rem; min-height: 1rem; }
+.perfil { text-align: center; padding: 1.5rem; border-radius: 12px; background: linear-gradient(160deg, #4a6cf7, #8e44ad); color: #fff; }
+.perfil img { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; border: 4px solid #fff; background: #ddd; }
+.perfil h2 { margin: .8rem 0 .2rem; word-break: break-word; }
+.perfil p { margin: 0; opacity: .9; }

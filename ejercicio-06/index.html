@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6. Calculadora de IMC</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<main>
+  <a class="volver" href="../index.html">← Volver al índice</a>
+  <h1>6. Calculadora de IMC</h1>
+  <label>Peso (kg)
+    <input id="peso" type="number" min="0" step="0.1" placeholder="Ej: 70">
+  </label>
+  <label>Estatura (m)
+    <input id="estatura" type="number" min="0" step="0.01" placeholder="Ej: 1.75">
+  </label>
+  <button id="btnCalcular">Calcular IMC</button>
+  <p id="resultado"></p>
+  <ul class="rangos">
+    <li><span class="bajo">●</span> Menos de 18.5: bajo peso</li>
+    <li><span class="normal">●</span> 18.5 a 24.9: normal</li>
+    <li><span class="sobrepeso">●</span> 25 a 29.9: sobrepeso</li>
+    <li><span class="obesidad">●</span> 30 o más: obesidad</li>
+  </ul>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

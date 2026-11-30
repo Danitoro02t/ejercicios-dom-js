@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  background: #f4f6fb; color: #222;
+  margin: 0; padding: 2rem 1rem;
+  display: flex; justify-content: center;
+}
+main {
+  background: #fff; width: 100%; max-width: 560px;
+  padding: 1.5rem 2rem; border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
+}
+h1 { font-size: 1.5rem; margin-top: .5rem; }
+input, select, textarea, button {
+  font: inherit; padding: .5rem .75rem;
+  border-radius: 8px; border: 1px solid #ccc;
+}
+button { background: #4a6cf7; color: #fff; border: none; cursor: pointer; }
+button:hover { background: #3653d6; }
+.fila { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.fila input, .fila textarea { flex: 1; min-width: 160px; }
+.error { color: #c0392b; }
+.exito { color: #1e8449; }
+.volver { font-size: .9rem; color: #4a6cf7; text-decoration: none; }
+
+.barra { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; }
+.filtros { display: flex; gap: .3rem; }
+.filtro { background: #e5e8f0; color: #333; padding: .35rem .7rem; font-size: .9rem; }
+.filtro:hover { background: #d5d9e5; }
+.filtro.activo { background: #4a6cf7; color: #fff; }
+.info { font-size: .9rem; color: #666; min-height: 1.2rem; }
+#lista { list-style: none; padding: 0; }
+#lista li { display: flex; align-items: center; gap: .5rem; padding: .6rem; border: 1px solid #eee; border-radius: 8px; margin-bottom: .5rem; transition: background .2s; }
+#lista li:hover { background: #f4f6fb; }
+#lista li .nombre { flex: 1; word-break: break-word; }
+.etiqueta { font-size: .75rem; padding: .15rem .5rem; border-radius: 999px; color: #fff; text-transform: uppercase; }
+.etiqueta.baja { background: #27ae60; }
+.etiqueta.media { background: #d68910; }
+.etiqueta.alta { background: #c0392b; }
+li.completada .nombre { text-decoration: line-through; color: #999; }
+li.completada { opacity: .7; }
+.btn-completar { background: #27ae60; padding: .3rem .6rem; font-size: .85rem; }
+.btn-completar:disabled { background: #aaa; cursor: default; }
+.btn-eliminar { background: #c0392b; padding: .3rem .6rem; font-size: .85rem; }
+.oculta { display: none !important; }
